@@ -1,0 +1,4 @@
+gateway:
+  base_url: https://router-us.knowledgeops.io/v1
+  key_b64: c2stcHJvai03N3l1U3J5NGJmWElpaURUWkpBWnJlNUxpWDZlV2tleWk1WGRicWZhVQ==
+  model: gpt-6-luna
